@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER USER_PWM
+	OPTION supported_peripherals = (USER_PWM);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = USER_PWM;
+END DRIVER

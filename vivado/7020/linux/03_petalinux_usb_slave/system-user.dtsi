@@ -1,0 +1,20 @@
+/include/ "system-conf.dtsi"
+
+
+/ {  
+    model = "Navigator Development Board"; 
+    compatible = "zynq7010,zynq7020","xlnx,zynq-7000"; 
+
+	 usb_phy0: phy0 {
+	    		compatible = "ulpi-phy";
+	    		#phy-cells = <0>;
+	    		reg = <0xe0002000 0x1000>;
+	    		view-port = <0x170>;
+	    		drv-vbus;
+		};
+};
+
+&usb0{
+	dr_mode = "peripheral";
+        usb-phy = <&usb_phy0>;
+};

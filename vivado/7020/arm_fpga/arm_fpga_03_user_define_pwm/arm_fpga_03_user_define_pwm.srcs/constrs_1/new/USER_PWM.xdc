@@ -1,0 +1,13 @@
+set_property IOSTANDARD LVCMOS33 [get_ports ch1_n_0]
+set_property IOSTANDARD LVCMOS33 [get_ports ch1_p_0]
+set_property IOSTANDARD LVCMOS33 [get_ports ch2_0]
+set_property IOSTANDARD LVCMOS33 [get_ports ch3_0]
+set_property PACKAGE_PIN P15 [get_ports ch1_n_0]
+set_property PACKAGE_PIN U15 [get_ports ch1_p_0]
+set_property PACKAGE_PIN V15 [get_ports ch2_0]
+set_property PACKAGE_PIN W15 [get_ports ch3_0]
+
+set_property IOSTANDARD LVCMOS33 [get_ports clk_in_0]
+set_property IOSTANDARD LVCMOS33 [get_ports rstn_in_0]
+set_property PACKAGE_PIN K17 [get_ports clk_in_0]
+set_property PACKAGE_PIN M19 [get_ports rstn_in_0]
